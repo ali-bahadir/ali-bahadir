@@ -2,7 +2,13 @@
 
 Data Scientist and Electronics Engineer based in Turkey.
 
-I work on customer analytics, machine learning and experimentation. In each project below I compare the result with a simple baseline, and say so when the baseline wins.
+I work on data science and AI in telecom R&D, turning network and operational data into models that people can rely on.
+
+- **Telecom:** predictive maintenance, alarm prediction, anomaly detection and real-time network traffic analysis
+- **LLMs:** self-hosted open-source models, retrieval-augmented generation (RAG) and fine-tuning
+- **Big data:** batch and streaming pipelines with Spark, Kafka, Cassandra and HDFS
+
+My professional work is not public. The projects below cover customer analytics, machine learning and experimentation on course and open datasets.
 
 ## Projects
 
@@ -19,8 +25,10 @@ I work on customer analytics, machine learning and experimentation. In each proj
 
 ## Tools
 
-**Analysis and modelling:** Python, pandas, scikit-learn, LightGBM, SciPy, statsmodels<br>
+**Machine learning:** Python, pandas, scikit-learn, LightGBM, SciPy, statsmodels<br>
 **Data:** SQL Server (T-SQL), PostgreSQL, DuckDB<br>
-**Engineering:** Git, pytest, Docker
+**Big data:** Apache Spark (PySpark), Kafka, Cassandra, HDFS<br>
+**LLMs:** Open-source LLMs, RAG, fine-tuning<br>
+**Engineering and reporting:** Git, pytest, Docker, Power BI
 
-The projects grew out of the [Miuul](https://miuul.com) data science courses.
+These projects grew out of the [Miuul](https://miuul.com) data science courses.
